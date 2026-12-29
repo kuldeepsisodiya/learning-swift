@@ -1,0 +1,16 @@
+# Learning Swift
+
+My Swift study notes, starting from the very basics. Each file is one small
+lesson that runs on its own and ends with a "Try it" exercise.
+
+Run a lesson:
+
+```bash
+swift day-01/01-hello.swift
+```
+
+## Day 1
+
+| Lesson | Topic |
+| --- | --- |
+| [01](day-01/01-hello.swift) | Printing to the screen |
