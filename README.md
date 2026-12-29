@@ -14,3 +14,4 @@ swift day-01/01-hello.swift
 | Lesson | Topic |
 | --- | --- |
 | [01](day-01/01-hello.swift) | Printing to the screen |
+| [02](day-01/02-variables.swift) | Constants and variables |
