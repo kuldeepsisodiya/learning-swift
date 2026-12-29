@@ -18,3 +18,4 @@ swift day-01/01-hello.swift
 | [03](day-01/03-types.swift) | Basic data types |
 | [04](day-01/04-operators.swift) | Operators |
 | [05](day-01/05-strings.swift) | Strings |
+| [06](day-01/06-conditions.swift) | if, else and switch |
