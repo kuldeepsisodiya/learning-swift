@@ -22,3 +22,4 @@ swift day-01/01-hello.swift
 | [07](day-01/07-loops.swift) | Loops |
 | [08](day-01/08-arrays.swift) | Arrays |
 | [09](day-01/09-functions.swift) | Functions |
+| [10](day-01/10-fizzbuzz.swift) | Practice: FizzBuzz |
