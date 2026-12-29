@@ -21,3 +21,4 @@ swift day-01/01-hello.swift
 | [06](day-01/06-conditions.swift) | if, else and switch |
 | [07](day-01/07-loops.swift) | Loops |
 | [08](day-01/08-arrays.swift) | Arrays |
+| [09](day-01/09-functions.swift) | Functions |
