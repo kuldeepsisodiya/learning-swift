@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<playground version='6.0' target-platform='macos' buildActiveScheme='true'>
+    <pages>
+        <page name='01 Hello'/>
+        <page name='02 Variables'/>
+        <page name='03 Types'/>
+        <page name='04 Operators'/>
+        <page name='05 Strings'/>
+        <page name='06 Conditions'/>
+        <page name='07 Loops'/>
+        <page name='08 Arrays'/>
+        <page name='09 Functions'/>
+        <page name='10 FizzBuzz'/>
+    </pages>
+</playground>
